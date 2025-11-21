@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    padding: 1rem;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    justify-items: center;
+background: linear-gradient(to left, rgb(170, 170, 170), rgb(101, 100, 102));
+
+}
+input, button {
+    padding: 0.5rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.Exercício {
+    background-color: #f9f9f9;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 40%;
+}
